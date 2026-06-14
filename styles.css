@@ -1789,7 +1789,7 @@ a {
 .footer-name h2 {
   margin: 0;
   font-family: "Black Ops One", "Anton", Impact, sans-serif;
-  font-size: clamp(80px, 15vw, 220px);
+  font-size: clamp(78px, 14.5vw, 210px);
   font-weight: 900;
   line-height: 0.85;
   letter-spacing: -1px;
